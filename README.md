@@ -6,8 +6,7 @@ A university project comparing recognised startup growth in Kerala, Karnataka an
 
 Karnataka recorded the largest increase in its recognised startup total, from 16,624 to 21,163. Tamil Nadu had the fastest percentage growth at 30.3%. Kerala and Karnataka grew at similar rates, 27.2% and 27.3%, respectively. Formal closures are reported as cumulative counts from a separate November 2025 snapshot.
 
-- [University study PDF](kerala-startup-atlas/blob/main/pdf/Kerala-Startup-Atlas-Study.pdf)
-- [Excel data workbook](/csvKerala-Startup-Atlas-Data.xlsx)
+[csv](csv/Kerala-startup-Altaas-Data.xlsx)
 
 ## Dashboard preview
 
